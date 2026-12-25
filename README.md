@@ -22,9 +22,18 @@
 ## Results
 
 - [ ] `ros2 run demo_nodes_cpp talker` + `ros2 run demo_nodes_py listener`
-  
+
+![ROS2 talker](week-01/screenshots/talker.png)
+![ROS2 listener](week-01/screenshots/listener.png)
+
 - [ ] turtlesim driven with the keyboard 
+
+![Drawing with turtlesim](week-01/screenshots/turtlesim.png)
+
 - [ ] Gazebo `shapes.sdf` demo running 
+
+![Running shapes.sdf to test gazebo](week-01/screenshots/shapes.png)
+
 
 ## What I learned
 
